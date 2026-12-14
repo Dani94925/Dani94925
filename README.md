@@ -18,6 +18,18 @@ Built from scratch with plain HTML, CSS and JavaScript. No frameworks.
 
 <img src="docs/desktop.png" alt="Desktop view" width="100%">
 
+### Code
+
+<img src="docs/code-kick.png" alt="The kick sequence in app.js" width="100%">
+
+| Config | CSS |
+|---|---|
+| <img src="docs/code-config.png" alt="config.js" width="100%"> | <img src="docs/code-css.png" alt="style.css" width="100%"> |
+
+| Security | HTML |
+|---|---|
+| <img src="docs/code-security.png" alt="Escaping and URL checks" width="100%"> | <img src="docs/code-html.png" alt="index.html with CSP" width="100%"> |
+
 Full-quality video: [docs/demo.mp4](docs/demo.mp4)
 
 [View the live site →](https://dani94925.github.io)
