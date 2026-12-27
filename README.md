@@ -11,6 +11,7 @@ https://github.com/user-attachments/assets/9bb00ff2-ad5f-46ab-b5af-c519094b66d4
 
 Everything in the video is made up: the job, the work orders, the barcodes, the file names and the field names. The source code is private.
 
+<img width="1170" height="1219" alt="how-a-  label-changes-on-screen" src="https://github.com/user-attachments/assets/43f8e5b5-2422-4749-a2ff-a9d66fb6c8bf" />
 ### Animated link-in-bio page
 Built from scratch with plain HTML, CSS and JavaScript. No frameworks.
 
