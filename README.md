@@ -3,6 +3,14 @@
 Full-stack developer building web apps for robotics & automation.
 Toronto 🇨🇦 · Python · JavaScript · TypeScript
 
+### Custom automation for CNC XML files
+
+Changing a work order or a floor by hand means editing the labels and barcodes in every XML file of a job. This automation does the whole job in one go, then checks its own work.
+
+https://github.com/user-attachments/assets/9bb00ff2-ad5f-46ab-b5af-c519094b66d4
+
+Everything in the video is made up: the job, the work orders, the barcodes, the file names and the field names. The source code is private.
+
 ### Animated link-in-bio page
 Built from scratch with plain HTML, CSS and JavaScript. No frameworks.
 
