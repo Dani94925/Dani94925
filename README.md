@@ -1,7 +1,12 @@
 # Hi, I'm Dani An
 
-Full-stack developer building web apps for robotics & automation.  
+Full-stack developer building web apps for robotics & automation.
 Toronto 🇨🇦 · Python · JavaScript · TypeScript
+
+### Custom automation for CNC XML files
+Automation that updates the work order, floor, labels and barcodes in every XML file of a job in one go, then checks its own work.
+
+**[View the project and demo video →](https://github.com/Dani94925/cnc-xml-automation)**
 
 ### Animated link-in-bio page
 Built from scratch with plain HTML, CSS and JavaScript. No frameworks.
@@ -19,7 +24,6 @@ Built from scratch with plain HTML, CSS and JavaScript. No frameworks.
 <img src="docs/desktop.png" alt="Desktop view" width="100%">
 
 ### Code
-
 <img src="docs/code-kick.png" alt="The kick sequence in app.js" width="100%">
 
 | Config | CSS |
